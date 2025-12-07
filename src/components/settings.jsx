@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faCog, faSun, faMoon } from '@fortawesome/free-solid-svg-icons'; 
+import { faPalette, faSun, faMoon } from '@fortawesome/free-solid-svg-icons'; 
 
 const Settings = () => {
     const [isPopupOpen, setIsPopupOpen] = useState(false);
@@ -49,7 +49,7 @@ const Settings = () => {
             onClick={togglePopup}
             className="p-3 bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 rounded-full shadow-md hover:bg-gray-300 dark:hover:bg-gray-600 transition duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
             aria-label="Toggle Theme Settings">
-            <FontAwesomeIcon icon={faCog} className={`w-5 h-5 transition-transform ${isPopupOpen ? 'rotate-90' : ''}`} />
+            <FontAwesomeIcon icon={faPalette} className={`w-5 h-5 transition-transform ${isPopupOpen ? 'rotate-90' : ''}`} />
           </button>
 
           {/* Popup Menu */}
