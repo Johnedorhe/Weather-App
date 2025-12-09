@@ -1,9 +1,10 @@
+import Weather from "./current-weather"
 
 
 function Main() {
     return(
         <div>
-            Main
+            <Weather />
         </div>
     )
 }

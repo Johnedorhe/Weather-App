@@ -1,14 +1,10 @@
-import Header from "./components/header"
-import Main from "./components/main"
+import Weather from "./components/current-weather"
 
 function App() {
   return(
-    <div  className="bg-zinc-200 dark:bg-gray-900 dark:text-white min-h-screen">
-      <header>
-        <Header />
-      </header>
+    <div  className="p-10 text-center bg-zinc-200 dark:bg-gray-900 dark:text-white min-h-screen">
       <main>
-        <Main />
+        <Weather />
       </main>
     </div>
   )
