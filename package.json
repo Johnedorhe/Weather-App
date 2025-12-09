@@ -1,6 +1,6 @@
 {
   "name": "weather-app",
-  "homepage": "https://johnedorhe.github.io/weather-app",
+  "homepage": "https://johnedorhe.github.io/weather-forecast-app",
   "private": true,
   "version": "0.0.0",
   "type": "module",
